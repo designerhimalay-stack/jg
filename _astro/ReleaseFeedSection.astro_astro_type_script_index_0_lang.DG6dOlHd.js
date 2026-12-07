@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.dg_TaJAQ.js";document.querySelectorAll(`[data-ac-feed]`).forEach(e);

@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.WhVNqvDg.js";e(document.querySelector(`[data-ac-faq]`));

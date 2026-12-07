@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.CC2URokp.js";import{n as t}from"./consent.qbzyLSMF.js";e(document.querySelector(`[data-ac-footer]`)),document.querySelector(`[data-ac-cookie-settings]`)?.addEventListener(`click`,t);var n=document.querySelector(`[data-ac-year]`);n&&(n.textContent=String(new Date().getFullYear()));

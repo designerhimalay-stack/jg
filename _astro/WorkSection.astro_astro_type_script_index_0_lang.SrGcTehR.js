@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.DBSLuAFo.js";import{t}from"./tabs.DD2zhRmV.js";var n=document.querySelector(`[data-ac-work]`);e(n),t(n.querySelector(`[data-ac-tabs-root]`));

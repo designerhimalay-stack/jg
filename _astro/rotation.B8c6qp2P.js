@@ -1,0 +1,1 @@
+function e(e,t,n){let r=t=>{e.toggleAttribute(`data-ac-hold`,t),n?.(t)};t.addEventListener(`focusin`,e=>r(e.target.matches(`:focus-visible`))),t.addEventListener(`focusout`,e=>{t.contains(e.relatedTarget)||r(!1)})}export{e as t};

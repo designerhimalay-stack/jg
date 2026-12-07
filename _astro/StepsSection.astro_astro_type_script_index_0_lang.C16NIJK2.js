@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.CAp4b9St.js";import{t}from"./tabs.Bh7-wUrK.js";var n=document.querySelector(`[data-ac-steps]`),r=n.querySelector(`[data-ac-steps-current]`);e(n),t(n.querySelector(`[data-ac-tabs-root]`),e=>{r.textContent=String(e+1).padStart(2,`0`)});

@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.Dyr-j2oi.js";e(document.querySelector(`[data-ac-stack]`));

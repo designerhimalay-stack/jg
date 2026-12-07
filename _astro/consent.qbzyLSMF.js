@@ -1,0 +1,1 @@
+var e=`jg-consent`,t=()=>{try{let t=window.localStorage.getItem(e);return t===`all`||t===`essential`?t:null}catch{return null}},n=t=>{try{window.localStorage.setItem(e,t)}catch{}window.dispatchEvent(new CustomEvent(`jg:consent`,{detail:t}))},r=()=>{window.dispatchEvent(new CustomEvent(`jg:consent-open`))};export{r as n,n as r,t};

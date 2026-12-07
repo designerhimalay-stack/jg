@@ -1,0 +1,1 @@
+function e(e){new IntersectionObserver(([t])=>e.toggleAttribute(`data-ac-in`,t.isIntersecting),{threshold:0,rootMargin:`-10% 0px -10% 0px`}).observe(e)}export{e as t};

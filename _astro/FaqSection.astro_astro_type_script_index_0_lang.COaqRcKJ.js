@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.dg_TaJAQ.js";e(document.querySelector(`[data-ac-faq]`));

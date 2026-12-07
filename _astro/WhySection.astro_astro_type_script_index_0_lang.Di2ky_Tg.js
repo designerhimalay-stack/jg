@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.CtTpTmrm.js";import{t}from"./tabs.CXS_Jkss.js";var n=document.querySelector(`[data-ac-why]`);e(n),t(n.querySelector(`[data-ac-tabs-root]`));

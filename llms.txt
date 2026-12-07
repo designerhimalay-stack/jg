@@ -1,0 +1,83 @@
+# JumpGrowth (USA & Canada)
+
+> JumpGrowth builds senior, AI-assisted product teams for companies in the United States and Canada. Headquarters: Richardson (Dallas area), Texas, USA.
+
+This file describes the global (USA/Canada) pages. The site's regional editions, each with its own services, industries and blog:
+- India: https://jumpgrowth.com/in/
+- UAE: https://jumpgrowth.com/uae/
+
+## About
+
+- Name: JumpGrowth
+- Markets: United States, Canada
+- Headquarters: 801 E Campbell Rd, Ste 365, Richardson, TX 75081, US
+- Email: info@jumpgrowth.com
+- Phone: (972) 454 4888
+- Site: https://designerhimalay-stack.github.io/
+
+## Core pages
+
+- [Home](https://designerhimalay-stack.github.io/): AI-assisted product teams for US and Canadian companies
+- [Software development company](https://designerhimalay-stack.github.io/about/): Dallas-headquartered studio, leadership and offices
+- [Book a discovery call](https://designerhimalay-stack.github.io/contact/): Map a practical team and delivery model
+- [Hire software developers FAQ](https://designerhimalay-stack.github.io/faq/): Individuals or full teams, start times, cost factors, X-shore
+- [Engagement models](https://designerhimalay-stack.github.io/engagement-models/): MVP, production, augmentation and capability centers
+- [How we build teams](https://designerhimalay-stack.github.io/how-we-build-teams/): Align, match, assemble, launch and scale
+
+## Team models
+
+- [MVP development company](https://designerhimalay-stack.github.io/mvp-development-company/): Dedicated squads that turn a validated idea into a first release
+- [Dedicated development team](https://designerhimalay-stack.github.io/dedicated-development-team/): Senior squads that build, test, release and run products already in market
+- [Hire a specialist developer](https://designerhimalay-stack.github.io/hire-specialist-developers/): Senior AI, data, cloud and product engineers, vetted and matched to your stack
+- [IT staff augmentation services](https://designerhimalay-stack.github.io/staff-augmentation-services/): Senior engineers who join your team, tools and stand-ups
+- [Product discovery services](https://designerhimalay-stack.github.io/product-discovery-services/): Define the problem, validate the solution and map the architecture before engineering
+- [Prototype to launch](https://designerhimalay-stack.github.io/prototype-to-launch/): Turn approved designs into a production application
+- [Global capability center services](https://designerhimalay-stack.github.io/global-capability-center/): Your own engineering center, Dallas-led, built, operated and transferred to you
+
+## Delivery for US & Canada buyers
+
+- [Hire Onshore Developer USA](https://designerhimalay-stack.github.io/hire-onshore-developers-usa/): US-based developers in your hours, stack and delivery process
+- [Hire nearshore developers in Canada](https://designerhimalay-stack.github.io/hire-nearshore-developers-canada/): Canada-based developers in US time zones, in English or French
+- [Nearshore developers in Mexico](https://designerhimalay-stack.github.io/nearshore-developers-in-mexico/): Mexico-based developers with US workday overlap
+- [Hire offshore developers in India](https://designerhimalay-stack.github.io/hire-offshore-developers-india/): India-based developers with planned US-hour overlap; sold from this US/CA site, not the India regional site
+- [Global capability center in India](https://designerhimalay-stack.github.io/global-capability-center-india/): Your own India engineering center, built, operated and transferred to you
+
+## Hire developers
+
+- [Hire UI/UX designers](https://designerhimalay-stack.github.io/hire-ui-ux-designers/): Research, design systems and hand-offs for US product teams
+- [Hire business analysts](https://designerhimalay-stack.github.io/hire-business-analysts/): Requirements, process maps and UAT for US product teams
+- [Hire React developer](https://designerhimalay-stack.github.io/hire-react-developers/): Next.js, TypeScript and component systems for US product teams
+- [Hire Angular developer](https://designerhimalay-stack.github.io/hire-angular-developers/): Upgrades, TypeScript and NgRx for US product teams
+- [Hire Node.js developer](https://designerhimalay-stack.github.io/hire-nodejs-developers/): APIs, NestJS and TypeScript for US product teams
+- [Hire Python developer](https://designerhimalay-stack.github.io/hire-python-developers/): Django, FastAPI and data work for US product teams
+- [Hire .NET developer](https://designerhimalay-stack.github.io/hire-dotnet-developers/): ASP.NET Core, C# and Framework upgrades for US product teams
+- [Hire Java developer](https://designerhimalay-stack.github.io/hire-java-developers/): Spring Boot, Kafka and JVM work for US product teams
+- [Hire PHP developer](https://designerhimalay-stack.github.io/hire-php-developers/): Laravel, Symfony and WordPress work for US product teams
+- [Hire iOS developer](https://designerhimalay-stack.github.io/hire-ios-developers/): Swift, SwiftUI and App Store work for US product teams
+- [Hire Android developer](https://designerhimalay-stack.github.io/hire-android-developers/): Kotlin, Jetpack Compose and Play releases for US product teams
+- [Hire Kotlin developers](https://designerhimalay-stack.github.io/hire-kotlin-developers/): Android, Multiplatform and Ktor work for US product teams
+- [Hire React Native developers](https://designerhimalay-stack.github.io/hire-react-native-developers/): TypeScript, Expo and native modules for US product teams
+- [Hire Flutter developers](https://designerhimalay-stack.github.io/hire-flutter-developers/): Dart, widgets and store releases for US product teams
+- [Hire fullstack developer](https://designerhimalay-stack.github.io/hire-full-stack-developers/): APIs, data and UI that ship as one feature for US teams
+- [Hire AI developers](https://designerhimalay-stack.github.io/hire-generative-ai-developers/): RAG, agents and evals for US product teams
+- [Hire Machine Learning developer](https://designerhimalay-stack.github.io/hire-machine-learning-developers/): Models, pipelines and MLOps for US product teams
+- [Hire Data Engineers](https://designerhimalay-stack.github.io/hire-data-engineers/): Pipelines, warehouses and lakehouses for US product teams
+- [Hire QA Engineers](https://designerhimalay-stack.github.io/hire-qa-engineers/): Test strategy, exploratory testing and automation for US product teams
+- [Hire QA Automation Engineers](https://designerhimalay-stack.github.io/hire-test-automation-engineers/): Playwright, Cypress and CI suites for US product teams
+- [Hire DevOps Engineers](https://designerhimalay-stack.github.io/hire-devops-engineers/): CI/CD, Kubernetes and Terraform for US product teams
+- See also other /hire-*/ pages for additional stacks and roles
+
+## Proof & insights
+
+- [Product case studies](https://designerhimalay-stack.github.io/case-studies/): Products our engineers helped ship
+- [Hire developers by industry](https://designerhimalay-stack.github.io/industries/): SaaS and tech, healthcare, devices, finance, manufacturing, logistics
+- [Hire SaaS and tech developers](https://designerhimalay-stack.github.io/industries/saas-tech/): Multi-tenant platforms, mobile apps and AI products
+- [Blog](https://designerhimalay-stack.github.io/blog/)
+- [Software development white papers](https://designerhimalay-stack.github.io/whitepaper/): AI-assisted delivery and mobile research
+- [Tech events](https://designerhimalay-stack.github.io/events/): Startup weeks and software conferences
+
+## Optional
+
+- [Privacy policy](https://designerhimalay-stack.github.io/privacy-policy/)
+- [Terms of use](https://designerhimalay-stack.github.io/terms-of-use/)
+- [Sitemap index](https://designerhimalay-stack.github.io/jg/sitemap_index.xml)

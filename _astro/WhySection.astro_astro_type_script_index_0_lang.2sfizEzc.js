@@ -1,0 +1,1 @@
+import{t as e}from"./in-view.CUC1O83h.js";import{t}from"./tabs.C_U62hlS.js";var n=document.querySelector(`[data-ac-why]`);e(n),t(n.querySelector(`[data-ac-tabs-root]`));

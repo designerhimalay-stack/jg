@@ -1,0 +1,1 @@
+function e(e){let t=document.querySelector(`.ac-nav`),n=document.documentElement,r=0,i=()=>{r=0;let i=e.getBoundingClientRect().bottom>(t?.offsetHeight??0)?`field`:`paper`;n.dataset.portalPhase!==i&&(n.dataset.portalPhase=i)},a=()=>{r||=requestAnimationFrame(i)};i(),window.addEventListener(`scroll`,a,{passive:!0}),window.addEventListener(`resize`,a,{passive:!0})}export{e as t};
